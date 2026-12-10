@@ -1,0 +1,38 @@
+Privacy policy
+Snake Siege: Tower Defense («Змейки Атакуют: Защита Башни»)
+Developer: CrabGame
+Android package: ru.crabgame.snakedefence
+Effective date: December 10, 2026.
+
+1. About the app
+This casual game is primarily intended for children. It stores game progress locally and uses Yandex advertising on startup. It has no accounts, chat, in-app purchases or user content uploads. Contact: maxsim3635@gmail.com.
+
+2. Local information
+Unlocked and completed levels are stored on your device. The app does not upload this progress to a developer server or provide cloud synchronization. Use Reset progress in the menu or clear the app data in Android settings to remove it. The game cannot restore deleted local progress.
+
+3. Advertising and third-party components
+The project includes Yandex Mobile Ads Unity Plugin 8.7.0. Its Android dependencies include Yandex Mobile Ads SDK 8.7.0 and AppMetrica SDK 8.0.0 supplied with the advertising integration. We do not configure independent product analytics or an AppMetrica API key for tracking player behaviour, and disable ad analytics reporting using the advertising SDK setting. These restrictions do not mean that no technical data is processed by third-party SDKs.
+When an ad is requested, Yandex may receive an IP address, technical app, Android, device and connection information, diagnostics, and information about ad requests, impressions and interactions. These may be processed for ad delivery, technical operation, fraud prevention and SDK measurement. The game does not provide the developer with a child’s name, phone number, contacts, photos, precise coordinates or messages.
+The advertising service is provided by Yandex LLC and entities identified in its documentation. Technical processing and retention depend on the SDK, its settings and Yandex policies. We do not set an arbitrary retention period for Yandex or promise that uninstalling the game removes data held by Yandex.
+
+4. Children’s privacy
+At every launch, before the first ad request, all users are treated as age-restricted (SetAgeRestricted(true)), personalisation consent is not granted (SetUserConsent(false)), and location tracking is disabled. The app does not request location permissions and removes Android advertising ID permission AD_ID. We do not collect a child’s age or birth date or ask children to register or submit personal information.
+A parent or legal guardian can contact maxsim3635@gmail.com to ask about a child’s information, access, correction or deletion. Do not include unnecessary child information. If additional processing requires a guardian’s consent, it must not start before the required consent has been obtained.
+
+5. Network use
+At most one ad is presented on the loading screen after a cold launch. If unavailable, the game opens its menu; it does not request ads between levels or merely when returning from the background. The current development configuration uses a Yandex demonstration ad unit, which may still make network requests. Gameplay and the embedded copy of this policy work offline.
+
+6. Policy hosting and external links
+The public copy is hosted at https://bitman8008.github.io/snakedefence-privacy/. The page contains no forms, analytics trackers or advertising scripts. GitHub processes technical website requests under its own policy. External websites and advertising destinations are also governed by their providers’ terms and policies.
+
+7. Deletion and contact
+Local progress can be deleted through the game or Android settings. Uninstalling is not a request to delete data held by advertising services. For third-party processing questions, consult Yandex documentation or contact maxsim3635@gmail.com. Support correspondence is used to respond and handle requests, not for advertising. It is retained only as needed for handling the request and applicable obligations.
+
+8. Third-party documents
+Yandex privacy: https://yandex.com/legal/confidential/
+Yandex Mobile Ads: https://ads.yandex.com/helpcenter/en/dev/unity/coppa
+AppMetrica: https://appmetrica.yandex.com/about/privacy
+GitHub privacy: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+9. Updates
+The policy is updated when SDKs, app features or processing practices change. The date appears at the beginning. The public link provides the current policy; the embedded copy corresponds to the installed game version.
